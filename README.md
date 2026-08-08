@@ -1,6 +1,8 @@
 Student Exam Score Prediction
+
 A machine learning regression project that predicts students' exam scores based on demographic, academic, and lifestyle-related features.
 This project focuses on practicing data preprocessing, pipelines, categorical encoding, feature scaling, multiple regression models, and model evaluation using Scikit-learn.
+
 📌 Project Overview
 The goal of this project is to predict a student's exam score using features such as:
 Age
